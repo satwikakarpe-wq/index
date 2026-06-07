@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Satwika Karpe | Integration Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#0a0a0f;--surface:#111118;--card:#16161f;--text:#f1f5f9;--secondary:#94a3b8;
+--muted:#475569;--accent:#6366f1;--teal:#2dd4bf;
+}
+[data-theme="light"]{--bg:#fff;--surface:#f8fafc;--card:#fff;--text:#0f172a;--secondary:#475569;--muted:#64748b;}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;padding:16px 32px;background:rgba(17,17,24,.7);backdrop-filter:blur(12px);z-index:100}
+nav a{color:var(--text);text-decoration:none;margin-left:20px}
+section{padding:96px 24px;max-width:1200px;margin:auto}
+.hero{min-height:100vh;display:flex;align-items:center;background:radial-gradient(circle at top,#1e1b4b,transparent 60%)}
+h1{font-size:64px;line-height:1.2;margin:0}
+h2{font-size:40px} h3{font-size:24px}
+.sub{color:var(--secondary)}
+.btn{display:inline-block;padding:12px 20px;background:var(--accent);color:#fff;text-decoration:none;border-radius:10px;margin-right:12px}
+.grid{display:grid;gap:24px}
+.projects{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--card);padding:24px;border-left:4px solid var(--accent);border-radius:12px;transition:.3s}
+.card:hover{transform:translateY(-4px)}
+.skills span{display:inline-block;background:var(--surface);padding:8px 12px;border-radius:999px;margin:6px}
+.timeline{border-left:2px solid var(--accent);padding-left:24px}
+.exp{margin-bottom:24px}
+footer{text-align:center;padding:32px;color:var(--secondary)}
+.toggle{cursor:pointer}
+@media(max-width:768px){h1{font-size:44px}h2{font-size:32px}}
+</style>
+</head>
+<body>
+<nav>
+<div><strong>Satwika Karpe</strong></div>
+<div>
+<a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a>
+<a href="#projects">Projects</a><a href="#contact">Contact</a>
+<button class="toggle" onclick="toggleTheme()">☀︎/☾</button>
+</div>
+</nav>
+
+<section class="hero">
+<div>
+<p style="color:#2dd4bf;font-family:'Fira Code',monospace">Senior Software Engineer</p>
+<h1>Satwika Karpe</h1>
+<h3 id="typewriter"></h3>
+<p class="sub">WebMethods Integration Developer • API Management • Dell Boomi • AWS • Production Support</p>
+<a class="btn" href="#projects">View My Work</a>
+<a class="btn" href="mailto:satwikakarpe@gmail.com">Hire Me</a>
+</div>
+</section>
+
+<section id="about">
+<h2>About</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+<div>
+<p>Integration specialist with experience designing, supporting and administering enterprise integration platforms using Software AG webMethods. Skilled in API Management, Integration Server, Universal Messaging, Trading Networks, production support, migrations and platform modernization.</p>
+</div>
+<div>
+<div class="card">
+<p><strong>Current Company:</strong> IntVerse.io</p>
+<p><strong>Experience:</strong> 4+ Years</p>
+<p><strong>Specialization:</strong> Enterprise Integration & Middleware</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="timeline">
+<div class="exp"><h3>Senior Software Engineer — IntVerse.io</h3><p>Feb 2026 – Present</p></div>
+<div class="exp"><h3>Programming Analyst — Cognizant</h3><p>Jan 2024 – Feb 2026</p></div>
+<div class="exp"><h3>Programming Analyst Trainee — Cognizant</h3><p>Jan 2023 – Jan 2024</p></div>
+<div class="exp"><h3>EAS IPM JAVA – Software AG WebMethods</h3><p>Mar 2022 – Dec 2022</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<span>webMethods Integration Server</span><span>API Gateway</span><span>Universal Messaging</span>
+<span>Broker</span><span>Trading Networks</span><span>Dell Boomi</span><span>AWS</span>
+<span>REST</span><span>SOAP</span><span>JMS</span><span>MFT</span><span>SFTP</span>
+<span>Linux</span><span>JIRA</span><span>Production Support</span>
+</div>
+</section>
+
+<section id="projects">
+<h2>Featured Projects</h2>
+<div class="grid projects">
+<div class="card">
+<h3>Tele2 Integration Platform</h3>
+<p>Enterprise telecom integrations built using webMethods Integration Server, UM, Broker and API Gateway.</p>
+<p><strong>Highlights:</strong> REST/SOAP APIs, B2B integrations, FTP/SFTP processing, HA environments, monitoring, upgrades, DR testing, production deployments and SLA-based support.</p>
+</div>
+<div class="card">
+<h3>WebMethods Infrastructure & Administration</h3>
+<p>Managed platform operations, migrations, security and performance.</p>
+<p><strong>Highlights:</strong> SSL certificate updates, Linux patching, vulnerability remediation, backup/restore, clustering, LDAP authentication and environment maintenance.</p>
+</div>
+<div class="card">
+<h3>Medtronic Trading Networks Integration</h3>
+<p>B2B integration implementation using Trading Networks and enterprise messaging.</p>
+<p><strong>Highlights:</strong> Partner profiles, roles, Integration Server configuration, MBOX, MFT, flat-file processing and SFTP integrations.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Education</h2>
+<div class="card">
+<h3>CMR Group of Institutions</h3>
+<p>B.Tech, Computer Science (2018–2022)</p>
+</div>
+</section>
+
+<section>
+<h2>Certifications</h2>
+<div class="grid projects">
+<div class="card">Certificate of Internship</div>
+<div class="card">C for Everyone: Structured Programming</div>
+<div class="card">Python101 for Data Science</div>
+<div class="card">JDBC and MySQL</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Let's Build Something Together</h2>
+<p>Email: <a href="mailto:satwikakarpe@gmail.com">satwikakarpe@gmail.com</a></p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/satwika-karpe-b432b91b4">linkedin.com/in/satwika-karpe-b432b91b4</a></p>
+</section>
+
+<footer>Satwika Karpe © 2026 • Built with HTML, CSS & JavaScript</footer>
+
+<script>
+const roles=["Integration Engineer","WebMethods Developer","API Management Specialist"];
+let i=0,j=0,del=false; const el=document.getElementById("typewriter");
+setInterval(()=>{
+el.textContent=roles[i].slice(0,j);
+if(!del){j++; if(j>roles[i].length){del=true; setTimeout(()=>{},800);}}
+else{j--; if(j===0){del=false;i=(i+1)%roles.length;}}
+},120);
+function toggleTheme(){
+document.documentElement.dataset.theme=document.documentElement.dataset.theme==="light"?"":"light";
+}
+</script>
+</body></html>
